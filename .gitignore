@@ -38,3 +38,8 @@ out/
 
 ### yaml 파일 제외
 *.yaml
+
+
+### 로컬 전용 파일
+docs/private/
+CLAUDE.local.md
